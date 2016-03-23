@@ -3,5 +3,5 @@
 - Login to https://letmestream.com
 - Go to "Plex Channel"
 - And you have your token ;)
-(keep it currefully)
+(keep it carrefully)
 
